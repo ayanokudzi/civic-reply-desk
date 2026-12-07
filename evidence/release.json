@@ -1,0 +1,8 @@
+{
+  "release": "1.0",
+  "model": "none",
+  "engine_sha256": "9e67253a2790922a51af4e87d0a1d84f78f8580405ae4bd148e10bca1a1ce43f",
+  "course_archive_sha256": "79a2cb01fa1d8f77158b80098fecb7cd3cbe78c586fe2ebd99a1b5b50efde80b",
+  "test_first_scored": "2026-12-06",
+  "development_after_scoring": "No changes to matcher, case facts, frozen data, reference checklists or pass rule."
+}

@@ -1,0 +1,9 @@
+simulated_officer,department,rating_1_to_5,comment
+P01,DOC,5,The date and pickup point are in the first two lines.
+P02,DOC,4,The case number makes the check quicker.
+P03,DOC,4,I can correct a draft before I sign.
+P04,DOC,3,It picked a replacement card when the citizen wanted a record.
+P05,BEN,5,I can see which income period the answer uses.
+P06,BEN,4,The next step is easy to read aloud.
+P07,BEN,4,I still have to check the file.
+P08,BEN,5,The appointment date helps me finish the letter.

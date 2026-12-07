@@ -1,0 +1,2102 @@
+[
+ {
+  "id": "P-08006",
+  "request": "Hello. What records are needed for the caregiver allowance?",
+  "facts": {
+   "reference": "P-08006",
+   "department": "BEN",
+   "office": "Northgate",
+   "date": "2026-11-07",
+   "evidence": "medical conclusion confirming constant care",
+   "status": "appointment confirmed"
+  },
+  "expected_template": "T23",
+  "required": [
+   "For the caregiver allowance",
+   "Northgate",
+   "P-08006",
+   "medical conclusion confirming constant care",
+   "Submit",
+   "2026-11-07"
+  ]
+ },
+ {
+  "id": "P-07006",
+  "request": "Which months count when you assess my means?",
+  "facts": {
+   "reference": "P-07006",
+   "department": "BEN",
+   "office": "Riverside",
+   "date": "2026-11-07",
+   "evidence": "regular income over three months",
+   "status": "appointment confirmed"
+  },
+  "expected_template": "T22",
+  "required": [
+   "For low-income support",
+   "Riverside",
+   "P-07006",
+   "regular income over three months",
+   "Bring",
+   "2026-11-07"
+  ]
+ },
+ {
+  "id": "P-03009",
+  "request": "My previous reply was unclear. Where do I get a duplicate of my entitlement card?",
+  "facts": {
+   "reference": "P-03009",
+   "department": "DOC",
+   "office": "Meadow Park",
+   "date": "2026-11-10",
+   "evidence": "one photo",
+   "status": "appointment confirmed"
+  },
+  "expected_template": "T35",
+  "required": [
+   "To replace your card",
+   "Meadow Park",
+   "P-03009",
+   "one photo",
+   "Submit",
+   "2026-11-10"
+  ]
+ },
+ {
+  "id": "P-03008",
+  "request": "Please help. Where do I get a duplicate of my entitlement card?",
+  "facts": {
+   "reference": "P-03008",
+   "department": "DOC",
+   "office": "Eastfield",
+   "date": "2026-11-09",
+   "evidence": "one photo",
+   "status": "appointment confirmed"
+  },
+  "expected_template": "T35",
+  "required": [
+   "To replace your card",
+   "Eastfield",
+   "P-03008",
+   "one photo",
+   "Submit",
+   "2026-11-09"
+  ]
+ },
+ {
+  "id": "P-09001",
+  "request": "What proof do I need for a senior transport pass?",
+  "facts": {
+   "reference": "P-09001",
+   "department": "BEN",
+   "office": "Eastfield",
+   "date": "2026-11-02",
+   "evidence": "65",
+   "status": "appointment confirmed"
+  },
+  "expected_template": "T24",
+  "required": [
+   "For the senior transport pass",
+   "Eastfield",
+   "P-09001",
+   "65",
+   "Bring",
+   "2026-11-02"
+  ]
+ },
+ {
+  "id": "P-06005",
+  "request": "Which documents do I bring for the child allowance?",
+  "facts": {
+   "reference": "P-06005",
+   "department": "BEN",
+   "office": "Riverside",
+   "date": "2026-11-06",
+   "evidence": "three months of income statements",
+   "status": "appointment confirmed"
+  },
+  "expected_template": "T21",
+  "required": [
+   "For the child allowance",
+   "Riverside",
+   "P-06005",
+   "three months of income statements",
+   "Bring",
+   "2026-11-06"
+  ]
+ },
+ {
+  "id": "P-02009",
+  "request": "Hello. I need an extract from the register. How do I request it?",
+  "facts": {
+   "reference": "P-02009",
+   "department": "DOC",
+   "office": "Harbour",
+   "date": "2026-11-10",
+   "evidence": "years to cover",
+   "status": "appointment confirmed"
+  },
+  "expected_template": "T34",
+  "required": [
+   "To request the historical extract",
+   "Harbour",
+   "P-02009",
+   "years to cover",
+   "Submit",
+   "2026-11-10"
+  ]
+ },
+ {
+  "id": "P-09004",
+  "request": "Please help. Where do I apply for the senior transport pass?",
+  "facts": {
+   "reference": "P-09004",
+   "department": "BEN",
+   "office": "Riverside",
+   "date": "2026-11-05",
+   "evidence": "65",
+   "status": "appointment confirmed"
+  },
+  "expected_template": "T24",
+  "required": [
+   "For the senior transport pass",
+   "Riverside",
+   "P-09004",
+   "65",
+   "Bring",
+   "2026-11-05"
+  ]
+ },
+ {
+  "id": "P-06000",
+  "request": "My previous reply was unclear. What paperwork does a parent need for the allowance?",
+  "facts": {
+   "reference": "P-06000",
+   "department": "BEN",
+   "office": "Northgate",
+   "date": "2026-11-01",
+   "evidence": "three months of income statements",
+   "status": "appointment confirmed"
+  },
+  "expected_template": "T21",
+  "required": [
+   "For the child allowance",
+   "Northgate",
+   "P-06000",
+   "three months of income statements",
+   "Bring",
+   "2026-11-01"
+  ]
+ },
+ {
+  "id": "P-05004",
+  "request": "When will my benefit decision be made?",
+  "facts": {
+   "reference": "P-05004",
+   "department": "BEN",
+   "office": "Harbour",
+   "date": "2026-11-05",
+   "evidence": "decision notice",
+   "status": "under review"
+  },
+  "expected_template": "T16",
+  "required": [
+   "Your benefits file is under review",
+   "Harbour",
+   "P-05004",
+   "decision notice",
+   "Expect",
+   "2026-11-05"
+  ]
+ },
+ {
+  "id": "P-03007",
+  "request": "Where do I get a duplicate of my entitlement card?",
+  "facts": {
+   "reference": "P-03007",
+   "department": "DOC",
+   "office": "Meadow Park",
+   "date": "2026-11-08",
+   "evidence": "one photo",
+   "status": "appointment confirmed"
+  },
+  "expected_template": "T35",
+  "required": [
+   "To replace your card",
+   "Meadow Park",
+   "P-03007",
+   "one photo",
+   "Submit",
+   "2026-11-08"
+  ]
+ },
+ {
+  "id": "P-02003",
+  "request": "Hello. I need an extract from the register. How do I request it?",
+  "facts": {
+   "reference": "P-02003",
+   "department": "DOC",
+   "office": "Harbour",
+   "date": "2026-11-04",
+   "evidence": "years to cover",
+   "status": "appointment confirmed"
+  },
+  "expected_template": "T34",
+  "required": [
+   "To request the historical extract",
+   "Harbour",
+   "P-02003",
+   "years to cover",
+   "Submit",
+   "2026-11-04"
+  ]
+ },
+ {
+  "id": "P-05006",
+  "request": "I already wrote about this. Which stage is my benefit application at?",
+  "facts": {
+   "reference": "P-05006",
+   "department": "BEN",
+   "office": "Eastfield",
+   "date": "2026-11-07",
+   "evidence": "decision notice",
+   "status": "under review"
+  },
+  "expected_template": "T16",
+  "required": [
+   "Your benefits file is under review",
+   "Eastfield",
+   "P-05006",
+   "decision notice",
+   "Expect",
+   "2026-11-07"
+  ]
+ },
+ {
+  "id": "P-00008",
+  "request": "Hello. Is my document ready for collection?",
+  "facts": {
+   "reference": "P-00008",
+   "department": "DOC",
+   "office": "Northgate",
+   "date": "2026-11-09",
+   "evidence": "photo ID",
+   "status": "ready for collection"
+  },
+  "expected_template": "T06",
+  "required": [
+   "Your certificate is ready",
+   "Northgate",
+   "P-00008",
+   "photo ID",
+   "Bring",
+   "2026-11-09"
+  ]
+ },
+ {
+  "id": "P-09003",
+  "request": "Please help. Which age applies to the senior transport pass?",
+  "facts": {
+   "reference": "P-09003",
+   "department": "BEN",
+   "office": "Harbour",
+   "date": "2026-11-04",
+   "evidence": "65",
+   "status": "appointment confirmed"
+  },
+  "expected_template": "T24",
+  "required": [
+   "For the senior transport pass",
+   "Harbour",
+   "P-09003",
+   "65",
+   "Bring",
+   "2026-11-04"
+  ]
+ },
+ {
+  "id": "P-02005",
+  "request": "Hello. I need an extract from the register. How do I request it?",
+  "facts": {
+   "reference": "P-02005",
+   "department": "DOC",
+   "office": "Eastfield",
+   "date": "2026-11-06",
+   "evidence": "years to cover",
+   "status": "appointment confirmed"
+  },
+  "expected_template": "T34",
+  "required": [
+   "To request the historical extract",
+   "Eastfield",
+   "P-02005",
+   "years to cover",
+   "Submit",
+   "2026-11-06"
+  ]
+ },
+ {
+  "id": "P-06008",
+  "request": "My previous reply was unclear. What paperwork does a parent need for the allowance?",
+  "facts": {
+   "reference": "P-06008",
+   "department": "BEN",
+   "office": "Riverside",
+   "date": "2026-11-09",
+   "evidence": "three months of income statements",
+   "status": "appointment confirmed"
+  },
+  "expected_template": "T21",
+  "required": [
+   "For the child allowance",
+   "Riverside",
+   "P-06008",
+   "three months of income statements",
+   "Bring",
+   "2026-11-09"
+  ]
+ },
+ {
+  "id": "P-09008",
+  "request": "I already wrote about this. At what age can I apply for the senior transport pass?",
+  "facts": {
+   "reference": "P-09008",
+   "department": "BEN",
+   "office": "Meadow Park",
+   "date": "2026-11-09",
+   "evidence": "65",
+   "status": "appointment confirmed"
+  },
+  "expected_template": "T24",
+  "required": [
+   "For the senior transport pass",
+   "Meadow Park",
+   "P-09008",
+   "65",
+   "Bring",
+   "2026-11-09"
+  ]
+ },
+ {
+  "id": "P-05003",
+  "request": "Please help. When will my benefit decision be made?",
+  "facts": {
+   "reference": "P-05003",
+   "department": "BEN",
+   "office": "Northgate",
+   "date": "2026-11-04",
+   "evidence": "decision notice",
+   "status": "under review"
+  },
+  "expected_template": "T16",
+  "required": [
+   "Your benefits file is under review",
+   "Northgate",
+   "P-05003",
+   "decision notice",
+   "Expect",
+   "2026-11-04"
+  ]
+ },
+ {
+  "id": "P-01007",
+  "request": "I need a date for my certificate order.",
+  "facts": {
+   "reference": "P-01007",
+   "department": "DOC",
+   "office": "Northgate",
+   "date": "2026-11-08",
+   "evidence": "collection notice",
+   "status": "in preparation"
+  },
+  "expected_template": "T17",
+  "required": [
+   "Your document order is in preparation",
+   "Northgate",
+   "P-01007",
+   "collection notice",
+   "Wait for",
+   "2026-11-08"
+  ]
+ },
+ {
+  "id": "P-06001",
+  "request": "My previous reply was unclear. What paperwork does a parent need for the allowance?",
+  "facts": {
+   "reference": "P-06001",
+   "department": "BEN",
+   "office": "Eastfield",
+   "date": "2026-11-02",
+   "evidence": "three months of income statements",
+   "status": "appointment confirmed"
+  },
+  "expected_template": "T21",
+  "required": [
+   "For the child allowance",
+   "Eastfield",
+   "P-06001",
+   "three months of income statements",
+   "Bring",
+   "2026-11-02"
+  ]
+ },
+ {
+  "id": "P-01009",
+  "request": "My previous reply was unclear. What is the status of my document order?",
+  "facts": {
+   "reference": "P-01009",
+   "department": "DOC",
+   "office": "Eastfield",
+   "date": "2026-11-10",
+   "evidence": "collection notice",
+   "status": "in preparation"
+  },
+  "expected_template": "T17",
+  "required": [
+   "Your document order is in preparation",
+   "Eastfield",
+   "P-01009",
+   "collection notice",
+   "Wait for",
+   "2026-11-10"
+  ]
+ },
+ {
+  "id": "P-00007",
+  "request": "Hello. Can I pick up my certificate now?",
+  "facts": {
+   "reference": "P-00007",
+   "department": "DOC",
+   "office": "Northgate",
+   "date": "2026-11-08",
+   "evidence": "photo ID",
+   "status": "ready for collection"
+  },
+  "expected_template": "T06",
+  "required": [
+   "Your certificate is ready",
+   "Northgate",
+   "P-00007",
+   "photo ID",
+   "Bring",
+   "2026-11-08"
+  ]
+ },
+ {
+  "id": "P-03001",
+  "request": "I already wrote about this. My entitlement card is unreadable. How can I replace it?",
+  "facts": {
+   "reference": "P-03001",
+   "department": "DOC",
+   "office": "Northgate",
+   "date": "2026-11-02",
+   "evidence": "one photo",
+   "status": "appointment confirmed"
+  },
+  "expected_template": "T35",
+  "required": [
+   "To replace your card",
+   "Northgate",
+   "P-03001",
+   "one photo",
+   "Submit",
+   "2026-11-02"
+  ]
+ },
+ {
+  "id": "P-05009",
+  "request": "I already wrote about this. When is my benefit decision due?",
+  "facts": {
+   "reference": "P-05009",
+   "department": "BEN",
+   "office": "Riverside",
+   "date": "2026-11-10",
+   "evidence": "decision notice",
+   "status": "under review"
+  },
+  "expected_template": "T16",
+  "required": [
+   "Your benefits file is under review",
+   "Riverside",
+   "P-05009",
+   "decision notice",
+   "Expect",
+   "2026-11-10"
+  ]
+ },
+ {
+  "id": "P-02006",
+  "request": "I already wrote about this. I need an extract from the register. How do I request it?",
+  "facts": {
+   "reference": "P-02006",
+   "department": "DOC",
+   "office": "Riverside",
+   "date": "2026-11-07",
+   "evidence": "years to cover",
+   "status": "appointment confirmed"
+  },
+  "expected_template": "T34",
+  "required": [
+   "To request the historical extract",
+   "Riverside",
+   "P-02006",
+   "years to cover",
+   "Submit",
+   "2026-11-07"
+  ]
+ },
+ {
+  "id": "P-04007",
+  "request": "I already wrote about this. Where do I submit a benefit application?",
+  "facts": {
+   "reference": "P-04007",
+   "department": "BEN",
+   "office": "Eastfield",
+   "date": "2026-11-08",
+   "evidence": "application form",
+   "status": "appointment confirmed"
+  },
+  "expected_template": "T04",
+  "required": [
+   "To open a benefits application",
+   "Eastfield",
+   "P-04007",
+   "application form",
+   "File",
+   "2026-11-08"
+  ]
+ },
+ {
+  "id": "P-01000",
+  "request": "Please help. When will my document order be ready?",
+  "facts": {
+   "reference": "P-01000",
+   "department": "DOC",
+   "office": "Eastfield",
+   "date": "2026-11-01",
+   "evidence": "collection notice",
+   "status": "in preparation"
+  },
+  "expected_template": "T17",
+  "required": [
+   "Your document order is in preparation",
+   "Eastfield",
+   "P-01000",
+   "collection notice",
+   "Wait for",
+   "2026-11-01"
+  ]
+ },
+ {
+  "id": "P-05007",
+  "request": "Hello. I filed weeks ago. Who has my file now?",
+  "facts": {
+   "reference": "P-05007",
+   "department": "BEN",
+   "office": "Meadow Park",
+   "date": "2026-11-08",
+   "evidence": "decision notice",
+   "status": "under review"
+  },
+  "expected_template": "T16",
+  "required": [
+   "Your benefits file is under review",
+   "Meadow Park",
+   "P-05007",
+   "decision notice",
+   "Expect",
+   "2026-11-08"
+  ]
+ },
+ {
+  "id": "P-02001",
+  "request": "Please help. What do I submit for an archival record?",
+  "facts": {
+   "reference": "P-02001",
+   "department": "DOC",
+   "office": "Northgate",
+   "date": "2026-11-02",
+   "evidence": "years to cover",
+   "status": "appointment confirmed"
+  },
+  "expected_template": "T34",
+  "required": [
+   "To request the historical extract",
+   "Northgate",
+   "P-02001",
+   "years to cover",
+   "Submit",
+   "2026-11-02"
+  ]
+ },
+ {
+  "id": "P-04006",
+  "request": "Please help. How do I apply for benefits?",
+  "facts": {
+   "reference": "P-04006",
+   "department": "BEN",
+   "office": "Northgate",
+   "date": "2026-11-07",
+   "evidence": "application form",
+   "status": "appointment confirmed"
+  },
+  "expected_template": "T04",
+  "required": [
+   "To open a benefits application",
+   "Northgate",
+   "P-04006",
+   "application form",
+   "File",
+   "2026-11-07"
+  ]
+ },
+ {
+  "id": "P-06009",
+  "request": "I already wrote about this. Which documents do I bring for the child allowance?",
+  "facts": {
+   "reference": "P-06009",
+   "department": "BEN",
+   "office": "Northgate",
+   "date": "2026-11-10",
+   "evidence": "three months of income statements",
+   "status": "appointment confirmed"
+  },
+  "expected_template": "T21",
+  "required": [
+   "For the child allowance",
+   "Northgate",
+   "P-06009",
+   "three months of income statements",
+   "Bring",
+   "2026-11-10"
+  ]
+ },
+ {
+  "id": "P-00004",
+  "request": "My previous reply was unclear. Where can I collect my certificate?",
+  "facts": {
+   "reference": "P-00004",
+   "department": "DOC",
+   "office": "Harbour",
+   "date": "2026-11-05",
+   "evidence": "photo ID",
+   "status": "ready for collection"
+  },
+  "expected_template": "T06",
+  "required": [
+   "Your certificate is ready",
+   "Harbour",
+   "P-00004",
+   "photo ID",
+   "Bring",
+   "2026-11-05"
+  ]
+ },
+ {
+  "id": "P-08004",
+  "request": "How do I apply for the caregiver allowance?",
+  "facts": {
+   "reference": "P-08004",
+   "department": "BEN",
+   "office": "Harbour",
+   "date": "2026-11-05",
+   "evidence": "medical conclusion confirming constant care",
+   "status": "appointment confirmed"
+  },
+  "expected_template": "T23",
+  "required": [
+   "For the caregiver allowance",
+   "Harbour",
+   "P-08004",
+   "medical conclusion confirming constant care",
+   "Submit",
+   "2026-11-05"
+  ]
+ },
+ {
+  "id": "P-01002",
+  "request": "I already wrote about this. I need a date for my certificate order.",
+  "facts": {
+   "reference": "P-01002",
+   "department": "DOC",
+   "office": "Riverside",
+   "date": "2026-11-03",
+   "evidence": "collection notice",
+   "status": "in preparation"
+  },
+  "expected_template": "T17",
+  "required": [
+   "Your document order is in preparation",
+   "Riverside",
+   "P-01002",
+   "collection notice",
+   "Wait for",
+   "2026-11-03"
+  ]
+ },
+ {
+  "id": "P-06004",
+  "request": "I already wrote about this. Which documents do I bring for the child allowance?",
+  "facts": {
+   "reference": "P-06004",
+   "department": "BEN",
+   "office": "Harbour",
+   "date": "2026-11-05",
+   "evidence": "three months of income statements",
+   "status": "appointment confirmed"
+  },
+  "expected_template": "T21",
+  "required": [
+   "For the child allowance",
+   "Harbour",
+   "P-06004",
+   "three months of income statements",
+   "Bring",
+   "2026-11-05"
+  ]
+ },
+ {
+  "id": "P-05008",
+  "request": "I already wrote about this. I filed weeks ago. Who has my file now?",
+  "facts": {
+   "reference": "P-05008",
+   "department": "BEN",
+   "office": "Eastfield",
+   "date": "2026-11-09",
+   "evidence": "decision notice",
+   "status": "under review"
+  },
+  "expected_template": "T16",
+  "required": [
+   "Your benefits file is under review",
+   "Eastfield",
+   "P-05008",
+   "decision notice",
+   "Expect",
+   "2026-11-09"
+  ]
+ },
+ {
+  "id": "P-04004",
+  "request": "What do I need for a first benefit application?",
+  "facts": {
+   "reference": "P-04004",
+   "department": "BEN",
+   "office": "Harbour",
+   "date": "2026-11-05",
+   "evidence": "application form",
+   "status": "appointment confirmed"
+  },
+  "expected_template": "T04",
+  "required": [
+   "To open a benefits application",
+   "Harbour",
+   "P-04004",
+   "application form",
+   "File",
+   "2026-11-05"
+  ]
+ },
+ {
+  "id": "P-01005",
+  "request": "Hello. What is the status of my document order?",
+  "facts": {
+   "reference": "P-01005",
+   "department": "DOC",
+   "office": "Eastfield",
+   "date": "2026-11-06",
+   "evidence": "collection notice",
+   "status": "in preparation"
+  },
+  "expected_template": "T17",
+  "required": [
+   "Your document order is in preparation",
+   "Eastfield",
+   "P-01005",
+   "collection notice",
+   "Wait for",
+   "2026-11-06"
+  ]
+ },
+ {
+  "id": "P-05005",
+  "request": "Please help. When will my benefit decision be made?",
+  "facts": {
+   "reference": "P-05005",
+   "department": "BEN",
+   "office": "Harbour",
+   "date": "2026-11-06",
+   "evidence": "decision notice",
+   "status": "under review"
+  },
+  "expected_template": "T16",
+  "required": [
+   "Your benefits file is under review",
+   "Harbour",
+   "P-05005",
+   "decision notice",
+   "Expect",
+   "2026-11-06"
+  ]
+ },
+ {
+  "id": "P-04009",
+  "request": "My previous reply was unclear. Where can I file a benefit application?",
+  "facts": {
+   "reference": "P-04009",
+   "department": "BEN",
+   "office": "Northgate",
+   "date": "2026-11-10",
+   "evidence": "application form",
+   "status": "appointment confirmed"
+  },
+  "expected_template": "T04",
+  "required": [
+   "To open a benefits application",
+   "Northgate",
+   "P-04009",
+   "application form",
+   "File",
+   "2026-11-10"
+  ]
+ },
+ {
+  "id": "P-00001",
+  "request": "Hello. They said my paper was waiting. Which desk has it?",
+  "facts": {
+   "reference": "P-00001",
+   "department": "DOC",
+   "office": "Northgate",
+   "date": "2026-11-02",
+   "evidence": "photo ID",
+   "status": "ready for collection"
+  },
+  "expected_template": "T06",
+  "required": [
+   "Your certificate is ready",
+   "Northgate",
+   "P-00001",
+   "photo ID",
+   "Bring",
+   "2026-11-02"
+  ]
+ },
+ {
+  "id": "P-07004",
+  "request": "My previous reply was unclear. Where can I apply for low-income support?",
+  "facts": {
+   "reference": "P-07004",
+   "department": "BEN",
+   "office": "Northgate",
+   "date": "2026-11-05",
+   "evidence": "regular income over three months",
+   "status": "appointment confirmed"
+  },
+  "expected_template": "T22",
+  "required": [
+   "For low-income support",
+   "Northgate",
+   "P-07004",
+   "regular income over three months",
+   "Bring",
+   "2026-11-05"
+  ]
+ },
+ {
+  "id": "P-03005",
+  "request": "My entitlement card was stolen. How do I replace it?",
+  "facts": {
+   "reference": "P-03005",
+   "department": "DOC",
+   "office": "Harbour",
+   "date": "2026-11-06",
+   "evidence": "one photo",
+   "status": "appointment confirmed"
+  },
+  "expected_template": "T35",
+  "required": [
+   "To replace your card",
+   "Harbour",
+   "P-03005",
+   "one photo",
+   "Submit",
+   "2026-11-06"
+  ]
+ },
+ {
+  "id": "P-00005",
+  "request": "My previous reply was unclear. Where can I collect my certificate?",
+  "facts": {
+   "reference": "P-00005",
+   "department": "DOC",
+   "office": "Harbour",
+   "date": "2026-11-06",
+   "evidence": "photo ID",
+   "status": "ready for collection"
+  },
+  "expected_template": "T06",
+  "required": [
+   "Your certificate is ready",
+   "Harbour",
+   "P-00005",
+   "photo ID",
+   "Bring",
+   "2026-11-06"
+  ]
+ },
+ {
+  "id": "P-06006",
+  "request": "Please help. What paperwork does a parent need for the allowance?",
+  "facts": {
+   "reference": "P-06006",
+   "department": "BEN",
+   "office": "Harbour",
+   "date": "2026-11-07",
+   "evidence": "three months of income statements",
+   "status": "appointment confirmed"
+  },
+  "expected_template": "T21",
+  "required": [
+   "For the child allowance",
+   "Harbour",
+   "P-06006",
+   "three months of income statements",
+   "Bring",
+   "2026-11-07"
+  ]
+ },
+ {
+  "id": "P-08000",
+  "request": "Hello. How do I apply for the caregiver allowance?",
+  "facts": {
+   "reference": "P-08000",
+   "department": "BEN",
+   "office": "Northgate",
+   "date": "2026-11-01",
+   "evidence": "medical conclusion confirming constant care",
+   "status": "appointment confirmed"
+  },
+  "expected_template": "T23",
+  "required": [
+   "For the caregiver allowance",
+   "Northgate",
+   "P-08000",
+   "medical conclusion confirming constant care",
+   "Submit",
+   "2026-11-01"
+  ]
+ },
+ {
+  "id": "P-03004",
+  "request": "My previous reply was unclear. Where do I get a duplicate of my entitlement card?",
+  "facts": {
+   "reference": "P-03004",
+   "department": "DOC",
+   "office": "Riverside",
+   "date": "2026-11-05",
+   "evidence": "one photo",
+   "status": "appointment confirmed"
+  },
+  "expected_template": "T35",
+  "required": [
+   "To replace your card",
+   "Riverside",
+   "P-03004",
+   "one photo",
+   "Submit",
+   "2026-11-05"
+  ]
+ },
+ {
+  "id": "P-08001",
+  "request": "My previous reply was unclear. What records are needed for the caregiver allowance?",
+  "facts": {
+   "reference": "P-08001",
+   "department": "BEN",
+   "office": "Riverside",
+   "date": "2026-11-02",
+   "evidence": "medical conclusion confirming constant care",
+   "status": "appointment confirmed"
+  },
+  "expected_template": "T23",
+  "required": [
+   "For the caregiver allowance",
+   "Riverside",
+   "P-08001",
+   "medical conclusion confirming constant care",
+   "Submit",
+   "2026-11-02"
+  ]
+ },
+ {
+  "id": "P-07002",
+  "request": "I already wrote about this. Where can I apply for low-income support?",
+  "facts": {
+   "reference": "P-07002",
+   "department": "BEN",
+   "office": "Harbour",
+   "date": "2026-11-03",
+   "evidence": "regular income over three months",
+   "status": "appointment confirmed"
+  },
+  "expected_template": "T22",
+  "required": [
+   "For low-income support",
+   "Harbour",
+   "P-07002",
+   "regular income over three months",
+   "Bring",
+   "2026-11-03"
+  ]
+ },
+ {
+  "id": "P-09000",
+  "request": "Please help. At what age can I apply for the senior transport pass?",
+  "facts": {
+   "reference": "P-09000",
+   "department": "BEN",
+   "office": "Meadow Park",
+   "date": "2026-11-01",
+   "evidence": "65",
+   "status": "appointment confirmed"
+  },
+  "expected_template": "T24",
+  "required": [
+   "For the senior transport pass",
+   "Meadow Park",
+   "P-09000",
+   "65",
+   "Bring",
+   "2026-11-01"
+  ]
+ },
+ {
+  "id": "P-01004",
+  "request": "I already wrote about this. When will my document order be ready?",
+  "facts": {
+   "reference": "P-01004",
+   "department": "DOC",
+   "office": "Eastfield",
+   "date": "2026-11-05",
+   "evidence": "collection notice",
+   "status": "in preparation"
+  },
+  "expected_template": "T17",
+  "required": [
+   "Your document order is in preparation",
+   "Eastfield",
+   "P-01004",
+   "collection notice",
+   "Wait for",
+   "2026-11-05"
+  ]
+ },
+ {
+  "id": "P-07008",
+  "request": "I already wrote about this. Where can I apply for low-income support?",
+  "facts": {
+   "reference": "P-07008",
+   "department": "BEN",
+   "office": "Meadow Park",
+   "date": "2026-11-09",
+   "evidence": "regular income over three months",
+   "status": "appointment confirmed"
+  },
+  "expected_template": "T22",
+  "required": [
+   "For low-income support",
+   "Meadow Park",
+   "P-07008",
+   "regular income over three months",
+   "Bring",
+   "2026-11-09"
+  ]
+ },
+ {
+  "id": "P-02008",
+  "request": "Please help. The notary wants a history of my old payments. What do I file?",
+  "facts": {
+   "reference": "P-02008",
+   "department": "DOC",
+   "office": "Harbour",
+   "date": "2026-11-09",
+   "evidence": "years to cover",
+   "status": "appointment confirmed"
+  },
+  "expected_template": "T34",
+  "required": [
+   "To request the historical extract",
+   "Harbour",
+   "P-02008",
+   "years to cover",
+   "Submit",
+   "2026-11-09"
+  ]
+ },
+ {
+  "id": "P-00009",
+  "request": "I already wrote about this. Where can I collect my certificate?",
+  "facts": {
+   "reference": "P-00009",
+   "department": "DOC",
+   "office": "Meadow Park",
+   "date": "2026-11-10",
+   "evidence": "photo ID",
+   "status": "ready for collection"
+  },
+  "expected_template": "T06",
+  "required": [
+   "Your certificate is ready",
+   "Meadow Park",
+   "P-00009",
+   "photo ID",
+   "Bring",
+   "2026-11-10"
+  ]
+ },
+ {
+  "id": "P-07007",
+  "request": "Hello. Which months count when you assess my means?",
+  "facts": {
+   "reference": "P-07007",
+   "department": "BEN",
+   "office": "Northgate",
+   "date": "2026-11-08",
+   "evidence": "regular income over three months",
+   "status": "appointment confirmed"
+  },
+  "expected_template": "T22",
+  "required": [
+   "For low-income support",
+   "Northgate",
+   "P-07007",
+   "regular income over three months",
+   "Bring",
+   "2026-11-08"
+  ]
+ },
+ {
+  "id": "P-08009",
+  "request": "My previous reply was unclear. Where do I file for the caregiver allowance?",
+  "facts": {
+   "reference": "P-08009",
+   "department": "BEN",
+   "office": "Eastfield",
+   "date": "2026-11-10",
+   "evidence": "medical conclusion confirming constant care",
+   "status": "appointment confirmed"
+  },
+  "expected_template": "T23",
+  "required": [
+   "For the caregiver allowance",
+   "Eastfield",
+   "P-08009",
+   "medical conclusion confirming constant care",
+   "Submit",
+   "2026-11-10"
+  ]
+ },
+ {
+  "id": "P-02000",
+  "request": "I already wrote about this. The notary wants a history of my old payments. What do I file?",
+  "facts": {
+   "reference": "P-02000",
+   "department": "DOC",
+   "office": "Northgate",
+   "date": "2026-11-01",
+   "evidence": "years to cover",
+   "status": "appointment confirmed"
+  },
+  "expected_template": "T34",
+  "required": [
+   "To request the historical extract",
+   "Northgate",
+   "P-02000",
+   "years to cover",
+   "Submit",
+   "2026-11-01"
+  ]
+ },
+ {
+  "id": "P-09006",
+  "request": "Hello. What proof do I need for a senior transport pass?",
+  "facts": {
+   "reference": "P-09006",
+   "department": "BEN",
+   "office": "Harbour",
+   "date": "2026-11-07",
+   "evidence": "65",
+   "status": "appointment confirmed"
+  },
+  "expected_template": "T24",
+  "required": [
+   "For the senior transport pass",
+   "Harbour",
+   "P-09006",
+   "65",
+   "Bring",
+   "2026-11-07"
+  ]
+ },
+ {
+  "id": "P-04008",
+  "request": "I already wrote about this. What do I need for a first benefit application?",
+  "facts": {
+   "reference": "P-04008",
+   "department": "BEN",
+   "office": "Northgate",
+   "date": "2026-11-09",
+   "evidence": "application form",
+   "status": "appointment confirmed"
+  },
+  "expected_template": "T04",
+  "required": [
+   "To open a benefits application",
+   "Northgate",
+   "P-04008",
+   "application form",
+   "File",
+   "2026-11-09"
+  ]
+ },
+ {
+  "id": "P-05000",
+  "request": "Hello. Which stage is my benefit application at?",
+  "facts": {
+   "reference": "P-05000",
+   "department": "BEN",
+   "office": "Northgate",
+   "date": "2026-11-01",
+   "evidence": "decision notice",
+   "status": "under review"
+  },
+  "expected_template": "T16",
+  "required": [
+   "Your benefits file is under review",
+   "Northgate",
+   "P-05000",
+   "decision notice",
+   "Expect",
+   "2026-11-01"
+  ]
+ },
+ {
+  "id": "P-09002",
+  "request": "Please help. What proof do I need for a senior transport pass?",
+  "facts": {
+   "reference": "P-09002",
+   "department": "BEN",
+   "office": "Harbour",
+   "date": "2026-11-03",
+   "evidence": "65",
+   "status": "appointment confirmed"
+  },
+  "expected_template": "T24",
+  "required": [
+   "For the senior transport pass",
+   "Harbour",
+   "P-09002",
+   "65",
+   "Bring",
+   "2026-11-03"
+  ]
+ },
+ {
+  "id": "P-04002",
+  "request": "Please help. Where can I file a benefit application?",
+  "facts": {
+   "reference": "P-04002",
+   "department": "BEN",
+   "office": "Northgate",
+   "date": "2026-11-03",
+   "evidence": "application form",
+   "status": "appointment confirmed"
+  },
+  "expected_template": "T04",
+  "required": [
+   "To open a benefits application",
+   "Northgate",
+   "P-04002",
+   "application form",
+   "File",
+   "2026-11-03"
+  ]
+ },
+ {
+  "id": "P-01006",
+  "request": "I already wrote about this. The slip is all I have. When will the paper be printed?",
+  "facts": {
+   "reference": "P-01006",
+   "department": "DOC",
+   "office": "Eastfield",
+   "date": "2026-11-07",
+   "evidence": "collection notice",
+   "status": "in preparation"
+  },
+  "expected_template": "T17",
+  "required": [
+   "Your document order is in preparation",
+   "Eastfield",
+   "P-01006",
+   "collection notice",
+   "Wait for",
+   "2026-11-07"
+  ]
+ },
+ {
+  "id": "P-07003",
+  "request": "My previous reply was unclear. Where can I apply for low-income support?",
+  "facts": {
+   "reference": "P-07003",
+   "department": "BEN",
+   "office": "Northgate",
+   "date": "2026-11-04",
+   "evidence": "regular income over three months",
+   "status": "appointment confirmed"
+  },
+  "expected_template": "T22",
+  "required": [
+   "For low-income support",
+   "Northgate",
+   "P-07003",
+   "regular income over three months",
+   "Bring",
+   "2026-11-04"
+  ]
+ },
+ {
+  "id": "P-07001",
+  "request": "I already wrote about this. Which months count when you assess my means?",
+  "facts": {
+   "reference": "P-07001",
+   "department": "BEN",
+   "office": "Harbour",
+   "date": "2026-11-02",
+   "evidence": "regular income over three months",
+   "status": "appointment confirmed"
+  },
+  "expected_template": "T22",
+  "required": [
+   "For low-income support",
+   "Harbour",
+   "P-07001",
+   "regular income over three months",
+   "Bring",
+   "2026-11-02"
+  ]
+ },
+ {
+  "id": "P-02004",
+  "request": "My previous reply was unclear. I need an extract from the register for a notary.",
+  "facts": {
+   "reference": "P-02004",
+   "department": "DOC",
+   "office": "Riverside",
+   "date": "2026-11-05",
+   "evidence": "years to cover",
+   "status": "appointment confirmed"
+  },
+  "expected_template": "T34",
+  "required": [
+   "To request the historical extract",
+   "Riverside",
+   "P-02004",
+   "years to cover",
+   "Submit",
+   "2026-11-05"
+  ]
+ },
+ {
+  "id": "P-05001",
+  "request": "My previous reply was unclear. What is the status of my benefit application?",
+  "facts": {
+   "reference": "P-05001",
+   "department": "BEN",
+   "office": "Meadow Park",
+   "date": "2026-11-02",
+   "evidence": "decision notice",
+   "status": "under review"
+  },
+  "expected_template": "T16",
+  "required": [
+   "Your benefits file is under review",
+   "Meadow Park",
+   "P-05001",
+   "decision notice",
+   "Expect",
+   "2026-11-02"
+  ]
+ },
+ {
+  "id": "P-08008",
+  "request": "Hello. What records are needed for the caregiver allowance?",
+  "facts": {
+   "reference": "P-08008",
+   "department": "BEN",
+   "office": "Harbour",
+   "date": "2026-11-09",
+   "evidence": "medical conclusion confirming constant care",
+   "status": "appointment confirmed"
+  },
+  "expected_template": "T23",
+  "required": [
+   "For the caregiver allowance",
+   "Harbour",
+   "P-08008",
+   "medical conclusion confirming constant care",
+   "Submit",
+   "2026-11-09"
+  ]
+ },
+ {
+  "id": "P-08002",
+  "request": "Please help. Where do I file for the caregiver allowance?",
+  "facts": {
+   "reference": "P-08002",
+   "department": "BEN",
+   "office": "Northgate",
+   "date": "2026-11-03",
+   "evidence": "medical conclusion confirming constant care",
+   "status": "appointment confirmed"
+  },
+  "expected_template": "T23",
+  "required": [
+   "For the caregiver allowance",
+   "Northgate",
+   "P-08002",
+   "medical conclusion confirming constant care",
+   "Submit",
+   "2026-11-03"
+  ]
+ },
+ {
+  "id": "P-06007",
+  "request": "Which documents do I bring for the child allowance?",
+  "facts": {
+   "reference": "P-06007",
+   "department": "BEN",
+   "office": "Northgate",
+   "date": "2026-11-08",
+   "evidence": "three months of income statements",
+   "status": "appointment confirmed"
+  },
+  "expected_template": "T21",
+  "required": [
+   "For the child allowance",
+   "Northgate",
+   "P-06007",
+   "three months of income statements",
+   "Bring",
+   "2026-11-08"
+  ]
+ },
+ {
+  "id": "P-06002",
+  "request": "What proof do you need for the child allowance?",
+  "facts": {
+   "reference": "P-06002",
+   "department": "BEN",
+   "office": "Meadow Park",
+   "date": "2026-11-03",
+   "evidence": "three months of income statements",
+   "status": "appointment confirmed"
+  },
+  "expected_template": "T21",
+  "required": [
+   "For the child allowance",
+   "Meadow Park",
+   "P-06002",
+   "three months of income statements",
+   "Bring",
+   "2026-11-03"
+  ]
+ },
+ {
+  "id": "P-08005",
+  "request": "I already wrote about this. How do I apply for the caregiver allowance?",
+  "facts": {
+   "reference": "P-08005",
+   "department": "BEN",
+   "office": "Harbour",
+   "date": "2026-11-06",
+   "evidence": "medical conclusion confirming constant care",
+   "status": "appointment confirmed"
+  },
+  "expected_template": "T23",
+  "required": [
+   "For the caregiver allowance",
+   "Harbour",
+   "P-08005",
+   "medical conclusion confirming constant care",
+   "Submit",
+   "2026-11-06"
+  ]
+ },
+ {
+  "id": "P-01008",
+  "request": "Hello. When will my document order be ready?",
+  "facts": {
+   "reference": "P-01008",
+   "department": "DOC",
+   "office": "Northgate",
+   "date": "2026-11-09",
+   "evidence": "collection notice",
+   "status": "in preparation"
+  },
+  "expected_template": "T17",
+  "required": [
+   "Your document order is in preparation",
+   "Northgate",
+   "P-01008",
+   "collection notice",
+   "Wait for",
+   "2026-11-09"
+  ]
+ },
+ {
+  "id": "P-04003",
+  "request": "I already wrote about this. I need to start claiming. Which office takes the paperwork?",
+  "facts": {
+   "reference": "P-04003",
+   "department": "BEN",
+   "office": "Northgate",
+   "date": "2026-11-04",
+   "evidence": "application form",
+   "status": "appointment confirmed"
+  },
+  "expected_template": "T04",
+  "required": [
+   "To open a benefits application",
+   "Northgate",
+   "P-04003",
+   "application form",
+   "File",
+   "2026-11-04"
+  ]
+ },
+ {
+  "id": "P-04005",
+  "request": "Please help. How do I apply for benefits?",
+  "facts": {
+   "reference": "P-04005",
+   "department": "BEN",
+   "office": "Riverside",
+   "date": "2026-11-06",
+   "evidence": "application form",
+   "status": "appointment confirmed"
+  },
+  "expected_template": "T04",
+  "required": [
+   "To open a benefits application",
+   "Riverside",
+   "P-04005",
+   "application form",
+   "File",
+   "2026-11-06"
+  ]
+ },
+ {
+  "id": "P-07009",
+  "request": "What period counts for low-income support?",
+  "facts": {
+   "reference": "P-07009",
+   "department": "BEN",
+   "office": "Harbour",
+   "date": "2026-11-10",
+   "evidence": "regular income over three months",
+   "status": "appointment confirmed"
+  },
+  "expected_template": "T22",
+  "required": [
+   "For low-income support",
+   "Harbour",
+   "P-07009",
+   "regular income over three months",
+   "Bring",
+   "2026-11-10"
+  ]
+ },
+ {
+  "id": "P-08007",
+  "request": "My previous reply was unclear. How do I apply for the caregiver allowance?",
+  "facts": {
+   "reference": "P-08007",
+   "department": "BEN",
+   "office": "Eastfield",
+   "date": "2026-11-08",
+   "evidence": "medical conclusion confirming constant care",
+   "status": "appointment confirmed"
+  },
+  "expected_template": "T23",
+  "required": [
+   "For the caregiver allowance",
+   "Eastfield",
+   "P-08007",
+   "medical conclusion confirming constant care",
+   "Submit",
+   "2026-11-08"
+  ]
+ },
+ {
+  "id": "P-03000",
+  "request": "My previous reply was unclear. How do I replace my entitlement card?",
+  "facts": {
+   "reference": "P-03000",
+   "department": "DOC",
+   "office": "Meadow Park",
+   "date": "2026-11-01",
+   "evidence": "one photo",
+   "status": "appointment confirmed"
+  },
+  "expected_template": "T35",
+  "required": [
+   "To replace your card",
+   "Meadow Park",
+   "P-03000",
+   "one photo",
+   "Submit",
+   "2026-11-01"
+  ]
+ },
+ {
+  "id": "P-03006",
+  "request": "Where do I get a duplicate of my entitlement card?",
+  "facts": {
+   "reference": "P-03006",
+   "department": "DOC",
+   "office": "Riverside",
+   "date": "2026-11-07",
+   "evidence": "one photo",
+   "status": "appointment confirmed"
+  },
+  "expected_template": "T35",
+  "required": [
+   "To replace your card",
+   "Riverside",
+   "P-03006",
+   "one photo",
+   "Submit",
+   "2026-11-07"
+  ]
+ },
+ {
+  "id": "P-04001",
+  "request": "What do I need for a first benefit application?",
+  "facts": {
+   "reference": "P-04001",
+   "department": "BEN",
+   "office": "Harbour",
+   "date": "2026-11-02",
+   "evidence": "application form",
+   "status": "appointment confirmed"
+  },
+  "expected_template": "T04",
+  "required": [
+   "To open a benefits application",
+   "Harbour",
+   "P-04001",
+   "application form",
+   "File",
+   "2026-11-02"
+  ]
+ },
+ {
+  "id": "P-05002",
+  "request": "My previous reply was unclear. I filed weeks ago. Who has my file now?",
+  "facts": {
+   "reference": "P-05002",
+   "department": "BEN",
+   "office": "Eastfield",
+   "date": "2026-11-03",
+   "evidence": "decision notice",
+   "status": "under review"
+  },
+  "expected_template": "T16",
+  "required": [
+   "Your benefits file is under review",
+   "Eastfield",
+   "P-05002",
+   "decision notice",
+   "Expect",
+   "2026-11-03"
+  ]
+ },
+ {
+  "id": "P-00003",
+  "request": "My previous reply was unclear. Where do I go to collect the certificate?",
+  "facts": {
+   "reference": "P-00003",
+   "department": "DOC",
+   "office": "Northgate",
+   "date": "2026-11-04",
+   "evidence": "photo ID",
+   "status": "ready for collection"
+  },
+  "expected_template": "T06",
+  "required": [
+   "Your certificate is ready",
+   "Northgate",
+   "P-00003",
+   "photo ID",
+   "Bring",
+   "2026-11-04"
+  ]
+ },
+ {
+  "id": "P-04000",
+  "request": "Please help. What do I need for a first benefit application?",
+  "facts": {
+   "reference": "P-04000",
+   "department": "BEN",
+   "office": "Harbour",
+   "date": "2026-11-01",
+   "evidence": "application form",
+   "status": "appointment confirmed"
+  },
+  "expected_template": "T04",
+  "required": [
+   "To open a benefits application",
+   "Harbour",
+   "P-04000",
+   "application form",
+   "File",
+   "2026-11-01"
+  ]
+ },
+ {
+  "id": "P-06003",
+  "request": "I already wrote about this. What proof do you need for the child allowance?",
+  "facts": {
+   "reference": "P-06003",
+   "department": "BEN",
+   "office": "Meadow Park",
+   "date": "2026-11-04",
+   "evidence": "three months of income statements",
+   "status": "appointment confirmed"
+  },
+  "expected_template": "T21",
+  "required": [
+   "For the child allowance",
+   "Meadow Park",
+   "P-06003",
+   "three months of income statements",
+   "Bring",
+   "2026-11-04"
+  ]
+ },
+ {
+  "id": "P-09005",
+  "request": "My previous reply was unclear. At what age can I apply for the senior transport pass?",
+  "facts": {
+   "reference": "P-09005",
+   "department": "BEN",
+   "office": "Eastfield",
+   "date": "2026-11-06",
+   "evidence": "65",
+   "status": "appointment confirmed"
+  },
+  "expected_template": "T24",
+  "required": [
+   "For the senior transport pass",
+   "Eastfield",
+   "P-09005",
+   "65",
+   "Bring",
+   "2026-11-06"
+  ]
+ },
+ {
+  "id": "P-00006",
+  "request": "Where can I collect my certificate?",
+  "facts": {
+   "reference": "P-00006",
+   "department": "DOC",
+   "office": "Eastfield",
+   "date": "2026-11-07",
+   "evidence": "photo ID",
+   "status": "ready for collection"
+  },
+  "expected_template": "T06",
+  "required": [
+   "Your certificate is ready",
+   "Eastfield",
+   "P-00006",
+   "photo ID",
+   "Bring",
+   "2026-11-07"
+  ]
+ },
+ {
+  "id": "P-00000",
+  "request": "Hello. Where can I collect my certificate?",
+  "facts": {
+   "reference": "P-00000",
+   "department": "DOC",
+   "office": "Eastfield",
+   "date": "2026-11-01",
+   "evidence": "photo ID",
+   "status": "ready for collection"
+  },
+  "expected_template": "T06",
+  "required": [
+   "Your certificate is ready",
+   "Eastfield",
+   "P-00000",
+   "photo ID",
+   "Bring",
+   "2026-11-01"
+  ]
+ },
+ {
+  "id": "P-03003",
+  "request": "I already wrote about this. How do I replace my entitlement card?",
+  "facts": {
+   "reference": "P-03003",
+   "department": "DOC",
+   "office": "Northgate",
+   "date": "2026-11-04",
+   "evidence": "one photo",
+   "status": "appointment confirmed"
+  },
+  "expected_template": "T35",
+  "required": [
+   "To replace your card",
+   "Northgate",
+   "P-03003",
+   "one photo",
+   "Submit",
+   "2026-11-04"
+  ]
+ },
+ {
+  "id": "P-09009",
+  "request": "My previous reply was unclear. Which age applies to the senior transport pass?",
+  "facts": {
+   "reference": "P-09009",
+   "department": "BEN",
+   "office": "Northgate",
+   "date": "2026-11-10",
+   "evidence": "65",
+   "status": "appointment confirmed"
+  },
+  "expected_template": "T24",
+  "required": [
+   "For the senior transport pass",
+   "Northgate",
+   "P-09009",
+   "65",
+   "Bring",
+   "2026-11-10"
+  ]
+ },
+ {
+  "id": "P-09007",
+  "request": "My previous reply was unclear. At what age can I apply for the senior transport pass?",
+  "facts": {
+   "reference": "P-09007",
+   "department": "BEN",
+   "office": "Riverside",
+   "date": "2026-11-08",
+   "evidence": "65",
+   "status": "appointment confirmed"
+  },
+  "expected_template": "T24",
+  "required": [
+   "For the senior transport pass",
+   "Riverside",
+   "P-09007",
+   "65",
+   "Bring",
+   "2026-11-08"
+  ]
+ },
+ {
+  "id": "P-01001",
+  "request": "My previous reply was unclear. When will my ordered certificate be ready?",
+  "facts": {
+   "reference": "P-01001",
+   "department": "DOC",
+   "office": "Harbour",
+   "date": "2026-11-02",
+   "evidence": "collection notice",
+   "status": "in preparation"
+  },
+  "expected_template": "T17",
+  "required": [
+   "Your document order is in preparation",
+   "Harbour",
+   "P-01001",
+   "collection notice",
+   "Wait for",
+   "2026-11-02"
+  ]
+ },
+ {
+  "id": "P-03002",
+  "request": "My travel credential went through the wash. Can I get another?",
+  "facts": {
+   "reference": "P-03002",
+   "department": "DOC",
+   "office": "Eastfield",
+   "date": "2026-11-03",
+   "evidence": "one photo",
+   "status": "appointment confirmed"
+  },
+  "expected_template": "T35",
+  "required": [
+   "To replace your card",
+   "Eastfield",
+   "P-03002",
+   "one photo",
+   "Submit",
+   "2026-11-03"
+  ]
+ },
+ {
+  "id": "P-07005",
+  "request": "Hello. Which months count when you assess my means?",
+  "facts": {
+   "reference": "P-07005",
+   "department": "BEN",
+   "office": "Riverside",
+   "date": "2026-11-06",
+   "evidence": "regular income over three months",
+   "status": "appointment confirmed"
+  },
+  "expected_template": "T22",
+  "required": [
+   "For low-income support",
+   "Riverside",
+   "P-07005",
+   "regular income over three months",
+   "Bring",
+   "2026-11-06"
+  ]
+ },
+ {
+  "id": "P-07000",
+  "request": "I already wrote about this. Which months count when you assess my means?",
+  "facts": {
+   "reference": "P-07000",
+   "department": "BEN",
+   "office": "Eastfield",
+   "date": "2026-11-01",
+   "evidence": "regular income over three months",
+   "status": "appointment confirmed"
+  },
+  "expected_template": "T22",
+  "required": [
+   "For low-income support",
+   "Eastfield",
+   "P-07000",
+   "regular income over three months",
+   "Bring",
+   "2026-11-01"
+  ]
+ },
+ {
+  "id": "P-02002",
+  "request": "I need an extract from the register for a notary.",
+  "facts": {
+   "reference": "P-02002",
+   "department": "DOC",
+   "office": "Eastfield",
+   "date": "2026-11-03",
+   "evidence": "years to cover",
+   "status": "appointment confirmed"
+  },
+  "expected_template": "T34",
+  "required": [
+   "To request the historical extract",
+   "Eastfield",
+   "P-02002",
+   "years to cover",
+   "Submit",
+   "2026-11-03"
+  ]
+ },
+ {
+  "id": "P-08003",
+  "request": "I already wrote about this. I look after my father. Which medical paperwork do you need?",
+  "facts": {
+   "reference": "P-08003",
+   "department": "BEN",
+   "office": "Northgate",
+   "date": "2026-11-04",
+   "evidence": "medical conclusion confirming constant care",
+   "status": "appointment confirmed"
+  },
+  "expected_template": "T23",
+  "required": [
+   "For the caregiver allowance",
+   "Northgate",
+   "P-08003",
+   "medical conclusion confirming constant care",
+   "Submit",
+   "2026-11-04"
+  ]
+ },
+ {
+  "id": "P-02007",
+  "request": "My previous reply was unclear. What do I submit for an archival record?",
+  "facts": {
+   "reference": "P-02007",
+   "department": "DOC",
+   "office": "Northgate",
+   "date": "2026-11-08",
+   "evidence": "years to cover",
+   "status": "appointment confirmed"
+  },
+  "expected_template": "T34",
+  "required": [
+   "To request the historical extract",
+   "Northgate",
+   "P-02007",
+   "years to cover",
+   "Submit",
+   "2026-11-08"
+  ]
+ },
+ {
+  "id": "P-01003",
+  "request": "What is the status of my document order?",
+  "facts": {
+   "reference": "P-01003",
+   "department": "DOC",
+   "office": "Meadow Park",
+   "date": "2026-11-04",
+   "evidence": "collection notice",
+   "status": "in preparation"
+  },
+  "expected_template": "T17",
+  "required": [
+   "Your document order is in preparation",
+   "Meadow Park",
+   "P-01003",
+   "collection notice",
+   "Wait for",
+   "2026-11-04"
+  ]
+ },
+ {
+  "id": "P-00002",
+  "request": "Please help. Where can I collect my certificate?",
+  "facts": {
+   "reference": "P-00002",
+   "department": "DOC",
+   "office": "Harbour",
+   "date": "2026-11-03",
+   "evidence": "photo ID",
+   "status": "ready for collection"
+  },
+  "expected_template": "T06",
+  "required": [
+   "Your certificate is ready",
+   "Harbour",
+   "P-00002",
+   "photo ID",
+   "Bring",
+   "2026-11-03"
+  ]
+ }
+]
